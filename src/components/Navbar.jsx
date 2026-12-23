@@ -1,50 +1,88 @@
 import { Link, useLocation } from 'react-router-dom';
 import { useState } from 'react';
 
+const PLAY_STORE_URL =
+  'https://play.google.com/store/apps/details?id=team.error.hoodly';
+
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
 
   const isActive = (path) => location.pathname === path;
 
+  const navLinks = [
+    { path: '/', label: 'Home' },
+    { path: '/contact', label: 'Contact' },
+    { path: '/privacy', label: 'Privacy Policy' },
+    { path: '/terms', label: 'Terms' },
+    { path: '/refund', label: 'Refund Policy' },
+  ];
+
   return (
-    <nav className="bg-slate-900 shadow-xl sticky top-0 z-50">
+    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/85 backdrop-blur-lg">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          <Link to="/" className="pl-5 md:pl-0 hover:scale-110 transition-all duration-300 filter hover:drop-shadow-[0_0_15px_rgba(34,211,238,0.7)]">
-            <img src="/image.png" alt="HOODLY" className="h-12 rounded-lg shadow-lg hover:shadow-cyan-500/50" />
+        <div className="flex justify-between items-center h-16 md:h-18">
+          {/* Brand */}
+          <Link to="/" className="flex items-center gap-2.5 group">
+            <img
+              src="/image.png"
+              alt="HOODLY"
+              className="h-10 w-10 rounded-xl object-cover shadow-sm ring-1 ring-indigo-500/20 group-hover:scale-105 transition-transform"
+            />
+            <div className="flex flex-col">
+              <span className="text-lg font-extrabold tracking-tight text-slate-900 leading-none">
+                HOODLY
+              </span>
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-indigo-600">
+                Smart Society App
+              </span>
+            </div>
           </Link>
 
-          {/* Desktop Menu */}
-          <ul className="hidden md:flex space-x-8">
-            <li className="relative group">
-              <Link to="/" className={`text-white font-medium transition-colors duration-300 ${isActive('/') ? 'text-yellow-300' : 'hover:text-yellow-300'}`}>
-                Home
+          {/* Desktop Nav */}
+          <nav className="hidden md:flex items-center gap-7">
+            {navLinks.map((link) => (
+              <Link
+                key={link.path}
+                to={link.path}
+                className={`text-sm font-semibold transition-colors ${
+                  isActive(link.path)
+                    ? 'text-indigo-600'
+                    : 'text-slate-600 hover:text-indigo-600'
+                }`}
+              >
+                {link.label}
               </Link>
-              <span className={`absolute bottom-0 left-0 w-full h-0.5 bg-yellow-300 transform origin-left transition-transform duration-300 ${isActive('/') ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}></span>
-            </li>
-            <li className="relative group">
-              <Link to="/contact" className={`text-white font-medium transition-colors duration-300 ${isActive('/contact') ? 'text-yellow-300' : 'hover:text-yellow-300'}`}>
-                Contact
-              </Link>
-              <span className={`absolute bottom-0 left-0 w-full h-0.5 bg-yellow-300 transform origin-left transition-transform duration-300 ${isActive('/contact') ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}></span>
-            </li>
-            <li className="relative group">
-              <Link to="/privacy" className={`text-white font-medium transition-colors duration-300 ${isActive('/privacy') ? 'text-yellow-300' : 'hover:text-yellow-300'}`}>
-                Privacy Policy
-              </Link>
-              <span className={`absolute bottom-0 left-0 w-full h-0.5 bg-yellow-300 transform origin-left transition-transform duration-300 ${isActive('/privacy') ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}></span>
-            </li>
-            <li className="relative group">
-              <Link to="/terms" className={`text-white font-medium transition-colors duration-300 ${isActive('/terms') ? 'text-yellow-300' : 'hover:text-yellow-300'}`}>
-                Terms & Conditions
-              </Link>
-              <span className={`absolute bottom-0 left-0 w-full h-0.5 bg-yellow-300 transform origin-left transition-transform duration-300 ${isActive('/terms') ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}></span>
-            </li>
-          </ul>
+            ))}
+          </nav>
 
-          {/* Mobile Menu Button */}
-          <button onClick={() => setIsOpen(!isOpen)} className="md:hidden text-white focus:outline-none">
+          {/* Desktop CTA */}
+          <div className="hidden md:flex items-center gap-3">
+            <a
+              href="mailto:support@hoodly.co.in"
+              className="text-xs font-semibold text-slate-600 hover:text-indigo-600 transition-colors"
+            >
+              support@hoodly.co.in
+            </a>
+            <a
+              href={PLAY_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-xs font-bold shadow-md shadow-indigo-500/25 hover:shadow-lg hover:from-indigo-700 hover:to-violet-700 transition-all"
+            >
+              <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z" />
+              </svg>
+              Download App
+            </a>
+          </div>
+
+          {/* Mobile Menu Toggle */}
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            className="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none"
+            aria-label="Toggle Menu"
+          >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               {isOpen ? (
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -56,31 +94,34 @@ function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Menu Overlay */}
+      {/* Mobile Drawer */}
       {isOpen && (
-        <div className="fixed inset-0 bg-black bg-opacity-50 z-40 md:hidden" onClick={() => setIsOpen(false)}></div>
-      )}
-
-      {/* Mobile Menu */}
-      <div className={`fixed top-0 left-0 h-full w-64 bg-slate-800 z-50 transform transition-transform duration-300 ease-in-out md:hidden ${isOpen ? 'translate-x-0' : '-translate-x-full'}`}>
-        <div className="p-4">
-          <div className="flex justify-between items-center mb-6">
-            <img src="/image.png" alt="HOODLY" className="h-10 ml-3 rounded-lg" />
-            <button onClick={() => setIsOpen(false)} className="text-white">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-              </svg>
-            </button>
-          </div>
-          <ul className="space-y-2">
-            <li><Link to="/" onClick={() => setIsOpen(false)} className={`block px-3 py-2 rounded transition-colors ${isActive('/') ? 'bg-cyan-500 text-white font-semibold' : 'text-white hover:bg-slate-700'}`}>Home</Link></li>
-            <li><Link to="/contact" onClick={() => setIsOpen(false)} className={`block px-3 py-2 rounded transition-colors ${isActive('/contact') ? 'bg-cyan-500 text-white font-semibold' : 'text-white hover:bg-slate-700'}`}>Contact</Link></li>
-            <li><Link to="/privacy" onClick={() => setIsOpen(false)} className={`block px-3 py-2 rounded transition-colors ${isActive('/privacy') ? 'bg-cyan-500 text-white font-semibold' : 'text-white hover:bg-slate-700'}`}>Privacy Policy</Link></li>
-            <li><Link to="/terms" onClick={() => setIsOpen(false)} className={`block px-3 py-2 rounded transition-colors ${isActive('/terms') ? 'bg-cyan-500 text-white font-semibold' : 'text-white hover:bg-slate-700'}`}>Terms & Conditions</Link></li>
-          </ul>
+        <div className="md:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-2 shadow-lg">
+          {navLinks.map((link) => (
+            <Link
+              key={link.path}
+              to={link.path}
+              onClick={() => setIsOpen(false)}
+              className={`block px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors ${
+                isActive(link.path)
+                  ? 'bg-indigo-50 text-indigo-600'
+                  : 'text-slate-700 hover:bg-slate-50'
+              }`}
+            >
+              {link.label}
+            </Link>
+          ))}
+          <a
+            href={PLAY_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-sm font-bold shadow-md"
+          >
+            Download on Google Play
+          </a>
         </div>
-      </div>
-    </nav>
+      )}
+    </header>
   );
 }
 

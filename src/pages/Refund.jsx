@@ -67,7 +67,7 @@ function Refund() {
 
           <section className="mb-8 sm:mb-10">
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3 sm:mb-4">5. Refund Request Process</h2>
-            <p className="text-sm sm:text-base text-gray-700 mb-3">For eligible cases, contact us at <strong>societyhub225@gmail.com</strong> and provide:</p>
+            <p className="text-sm sm:text-base text-gray-700 mb-3">For eligible cases, contact us at <strong>support@hoodly.co.in</strong> and provide:</p>
             <ul className="list-disc pl-5 sm:pl-6 text-sm sm:text-base text-gray-700 space-y-2">
               <li>Transaction ID</li>
               <li>Registered details</li>
@@ -83,7 +83,7 @@ function Refund() {
           <section className="mb-8 sm:mb-10">
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3 sm:mb-4">Contact</h2>
             <div className="bg-gradient-to-br from-green-50 to-emerald-50 p-4 sm:p-6 md:p-8 rounded-xl border border-green-200">
-              <p className="text-sm sm:text-base text-gray-700 mb-2"><strong>Email:</strong> societyhub225@gmail.com</p>
+              <p className="text-sm sm:text-base text-gray-700 mb-2"><strong>Email:</strong> support@hoodly.co.in</p>
               <p className="text-sm sm:text-base text-gray-700"><strong>Operated by:</strong> Sociolink Hub LLP</p>
             </div>
           </section>
