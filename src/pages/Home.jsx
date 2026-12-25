@@ -419,10 +419,10 @@ function Home() {
               Get HOODLY on Google Play
             </a>
             <a
-              href="mailto:support@hoodly.co.in"
+              href="mailto:societyhub225@gmail.com"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-white/15 hover:bg-white/20 border border-white/30 text-white font-bold text-sm transition-all"
             >
-              Email: support@hoodly.co.in
+              Email: societyhub225@gmail.com
             </a>
           </div>
         </div>

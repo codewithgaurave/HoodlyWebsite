@@ -108,10 +108,10 @@ function Footer() {
                   </svg>
                 </span>
                 <a
-                  href="mailto:support@hoodly.co.in"
+                  href="mailto:societyhub225@gmail.com"
                   className="hover:text-white font-medium transition-colors"
                 >
-                  support@hoodly.co.in
+                  societyhub225@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-2.5">

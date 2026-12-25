@@ -20,7 +20,7 @@ function Contact() {
     const body = encodeURIComponent(
       `Name: ${form.name}\nEmail: ${form.email}\nPhone: ${form.phone}\n\nMessage:\n${form.message}`
     );
-    window.location.href = `mailto:support@hoodly.co.in?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:societyhub225@gmail.com?subject=${subject}&body=${body}`;
     setSubmitted(true);
   };
 
@@ -53,7 +53,7 @@ function Contact() {
             <p className="text-sm text-slate-500 mb-6">
               Fill out the form below to email our support team directly at{' '}
               <span className="font-semibold text-indigo-600">
-                support@hoodly.co.in
+                societyhub225@gmail.com
               </span>
               .
             </p>
@@ -61,7 +61,7 @@ function Contact() {
             {submitted && (
               <div className="mb-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium">
                 Your email app has been opened to send this message to{' '}
-                <strong>support@hoodly.co.in</strong>.
+                <strong>societyhub225@gmail.com</strong>.
               </div>
             )}
 
@@ -144,10 +144,10 @@ function Contact() {
                 <div>
                   <h3 className="text-sm font-bold text-slate-900">Support Email</h3>
                   <a
-                    href="mailto:support@hoodly.co.in"
+                    href="mailto:societyhub225@gmail.com"
                     className="text-sm font-semibold text-indigo-600 hover:underline"
                   >
-                    support@hoodly.co.in
+                    societyhub225@gmail.com
                   </a>
                   <p className="text-xs text-slate-500 mt-1">
                     For Society Code requests, provider support &amp; general queries
