@@ -59,10 +59,10 @@ function Navbar() {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="mailto:societyhub225@gmail.com"
+              href="mailto:sociolinkhub@gmail.com"
               className="text-xs font-semibold text-slate-600 hover:text-indigo-600 transition-colors"
             >
-              societyhub225@gmail.com
+              sociolinkhub@gmail.com
             </a>
             <a
               href={PLAY_STORE_URL}

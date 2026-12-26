@@ -419,10 +419,16 @@ function Home() {
               Get HOODLY on Google Play
             </a>
             <a
-              href="mailto:societyhub225@gmail.com"
+              href="mailto:sociolinkhub@gmail.com"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-white/15 hover:bg-white/20 border border-white/30 text-white font-bold text-sm transition-all"
             >
-              Email: societyhub225@gmail.com
+              Email: sociolinkhub@gmail.com
+            </a>
+            <a
+              href="tel:+918953404055"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-emerald-500/25 hover:bg-emerald-500/35 border border-emerald-300/40 text-white font-bold text-sm transition-all"
+            >
+              Call / WhatsApp: +91 8953404055
             </a>
           </div>
         </div>

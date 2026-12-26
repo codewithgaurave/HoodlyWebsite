@@ -119,7 +119,7 @@ function Terms() {
           <section className="mb-8 sm:mb-10">
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3 sm:mb-4">13. Contact</h2>
             <div className="bg-gradient-to-br from-purple-50 to-pink-50 p-4 sm:p-6 md:p-8 rounded-xl border border-purple-200">
-              <p className="text-sm sm:text-base text-gray-700 mb-2"><strong>Email:</strong> societyhub225@gmail.com</p>
+              <p className="text-sm sm:text-base text-gray-700 mb-2"><strong>Email:</strong> sociolinkhub@gmail.com</p>
               <p className="text-sm sm:text-base text-gray-700"><strong>Operated by:</strong> Sociolink Hub LLP</p>
             </div>
           </section>

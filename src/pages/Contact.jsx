@@ -20,7 +20,7 @@ function Contact() {
     const body = encodeURIComponent(
       `Name: ${form.name}\nEmail: ${form.email}\nPhone: ${form.phone}\n\nMessage:\n${form.message}`
     );
-    window.location.href = `mailto:societyhub225@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:sociolinkhub@gmail.com?subject=${subject}&body=${body}`;
     setSubmitted(true);
   };
 
@@ -53,7 +53,7 @@ function Contact() {
             <p className="text-sm text-slate-500 mb-6">
               Fill out the form below to email our support team directly at{' '}
               <span className="font-semibold text-indigo-600">
-                societyhub225@gmail.com
+                sociolinkhub@gmail.com
               </span>
               .
             </p>
@@ -61,7 +61,7 @@ function Contact() {
             {submitted && (
               <div className="mb-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium">
                 Your email app has been opened to send this message to{' '}
-                <strong>societyhub225@gmail.com</strong>.
+                <strong>sociolinkhub@gmail.com</strong>.
               </div>
             )}
 
@@ -144,13 +144,33 @@ function Contact() {
                 <div>
                   <h3 className="text-sm font-bold text-slate-900">Support Email</h3>
                   <a
-                    href="mailto:societyhub225@gmail.com"
+                    href="mailto:sociolinkhub@gmail.com"
                     className="text-sm font-semibold text-indigo-600 hover:underline"
                   >
-                    societyhub225@gmail.com
+                    sociolinkhub@gmail.com
                   </a>
                   <p className="text-xs text-slate-500 mt-1">
                     For Society Code requests, provider support &amp; general queries
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="p-3 rounded-xl bg-amber-50 text-amber-600 shrink-0">
+                  <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900">Phone / WhatsApp</h3>
+                  <a
+                    href="tel:+918953404055"
+                    className="text-sm font-semibold text-indigo-600 hover:underline"
+                  >
+                    +91 8953404055
+                  </a>
+                  <p className="text-xs text-slate-500 mt-1">
+                    Call or message us on WhatsApp for quick assistance
                   </p>
                 </div>
               </div>
